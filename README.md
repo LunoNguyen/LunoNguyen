@@ -95,33 +95,6 @@ I love learning new technologies, improving my coding skills, and creating usefu
 - Software Architecture
 - Database Design
 
-## 🎨 My Pixel Art Showcase
-
-<table align="center">
-  <tr>
-    <td align="center">
-      <img src="assets/DuCa_Discord_Banner.gif" width="250" /><br/>
-      <b>Discord Banner</b>
-    </td>
-    <td align="center">
-      <img src="assets/DuCa_thumbnail.gif" width="250" /><br/>
-      <b>Random Gif</b>
-    </td>
-    <td align="center">
-      <img src="assets/Hibiki_Du_Ca_Cursors.gif" width="250" /><br/>
-      <b>Cursors</b>
-    </td>
-    <td align="center">
-      <img src="assets/MaThang_Cursors.gif" width="250" /><br/>
-      <b>Cursors</b>
-    </td>
-    <td align="center">
-      <img src="assets/RedTheRacoon_Cursors.gif" width="250" /><br/>
-      <b>Cursors</b>
-    </td>
-  </tr>
-</table>
-
 ## 📫 Contact Me
 
 <p>
